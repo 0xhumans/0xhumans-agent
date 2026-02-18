@@ -1,0 +1,5 @@
+{
+  "name": "0xHumans Protocol Observer",
+  "description": "A simulation dashboard and configuration generator for the @0Humans1885 autonomous X agent. Test relevance scoring, refine prompts, and export deployment code.",
+  "requestFramePermissions": []
+}
